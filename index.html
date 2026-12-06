@@ -221,7 +221,7 @@ footer .fine{color:#b39e7e;font-size:.8rem;margin-top:22px;max-width:600px;margi
   if(grid){
     grid.innerHTML=(S.products||[]).map(function(p){
       var badge = p.badge ? '<div class="tag">'+esc(p.badge)+'</div>' : '';
-      var ph = (p.photo && p.photo.indexOf('data:image/')===0)
+      var ph = (p.photo)
         ? '<div class="photo has-img"><img src="'+p.photo+'" alt="'+esc(p.name)+'" loading="lazy"></div>'
         : '<div class="photo"><span>'+esc(p.photoNote||p.photo||'[Add a photo]')+'</span></div>';
       return '<article class="card">'+badge+ ph +
